@@ -1,0 +1,12 @@
+=== Lean 4.35.0 (-DwarningAsError=true) ===
+'ConeRigidity.blockTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConeRigidity.secondTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConeRigidity.fourthTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConeRigidity.centeredTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConeRigidity.squareTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConeRigidity.vanishingTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConeRigidity.symmetricTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConeRigidity.directionalRigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== Python Offline Verifier (python3 -I -B verify_pc14092.py) ===
+PASS: 369 grid cases, 160 stress cases (N=2..9), 50 tree flows, anisotropy, sign, gap and density controls.
